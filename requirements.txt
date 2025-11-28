@@ -1,0 +1,11 @@
+numpy 
+pandas
+matplotlib
+librosa 
+soundfile
+scikit-learn
+tensorflow
+keras
+kagglehub
+seaborn
+openl3
